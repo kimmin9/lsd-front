@@ -1,0 +1,33 @@
+.home-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  background: #f6f2ec;
+  color: #2f2a24;
+}
+
+.home-card {
+  background: #ffffff;
+  padding: 28px 32px;
+  border-radius: 20px;
+  box-shadow: 0 16px 32px rgba(35, 30, 25, 0.12);
+  text-align: center;
+}
+
+.home-card h1 {
+  margin: 0 0 8px;
+}
+
+.home-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: #b76a2d;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home-link:hover {
+  text-decoration: underline;
+}
